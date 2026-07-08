@@ -46,7 +46,7 @@ config.vm.synced_folder ".", "/home/vagrant/files", type: "nfs"
 
 Un detall important és que per usar NFS si usem VirtualBox cal definir una xarxa privada o pública, ja que per NAT no es veuen les dues màquines.
 
-Es poden especificar més detalls de la compartició com podeu veure a la documentació oficial [link](https://www.vagrantup.com/docs/synced-folders/nfs.html)
+Es poden especificar més detalls de la compartició com podeu veure a la documentació oficial [enllaç a la documentació](https://www.vagrantup.com/docs/synced-folders/nfs.html)
 
 ## SMB
 
@@ -60,7 +60,7 @@ La forma bàsica de compartir una carpeta mitjançant SMB és la següent:
 end
 ```
 
-**Per utilitzar SMB en Windows cal tenir privilegis d'administració**. Una llista completa de les diferents opcions les podeu trobar [la documentació](https://www.vagrantup.com/docs/synced-folders/smb.html).
+**Per utilitzar SMB en Windows cal tenir privilegis d'administració**. Una llista completa de les diferents opcions les podeu trobar [enllaç a la documentació](https://www.vagrantup.com/docs/synced-folders/smb.html).
 
 ## RSync
 
@@ -80,7 +80,7 @@ Una característica és que permet excloure arxius o carpetes de la sincronitzac
     end
 ```
 
-De la mateixa manera que els dos mètodes anteriors, a la guia oficial de Vagrant trobareu una explicació més detallada dels diferents arguments [link](https://www.vagrantup.com/docs/synced-folders/rsync.html).
+De la mateixa manera que els dos mètodes anteriors, a la guia oficial de Vagrant trobareu una explicació més detallada dels diferents arguments [enllaç a la documentació](https://www.vagrantup.com/docs/synced-folders/rsync.html).
 
 [<< Tornar a índex AA3](../README.md)
 

@@ -16,10 +16,10 @@ vagrant -h
 Usage: vagrant [options] <command> [<args>]
 
     -v, --version                    Print the version and exit.
-	-h, --help                       Print this help.
-		
+    -h, --help                       Print this help.
+
 Common commands:
-	Common commands:
+   Common commands:
      box             manages boxes: installation, removal, etc.
      cloud           manages everything related to Vagrant Cloud
      destroy         stops and deletes all traces of the vagrant machine
@@ -50,7 +50,6 @@ Common commands:
      winrm-config    outputs WinRM configuration to connect to the machine
 
 
-																																	 
 For help on any individual command run `vagrant COMMAND -h`
 
 Additional subcommands are available, but are either more advanced
@@ -209,7 +208,7 @@ Amb aquesta comanda arrancarem un etorn Vagrant. Aquest procés pot implicar des
 
 Disposa de diversos arguments, però pel funcionament bàsic no els utilitzarem de manera que els comentarem més endavant.
 
-# halt
+## halt
 
 Atura la màquina, de la mateixa manera que podem aturar una màquina virtual des del virtualitzador. Quan una màquina no s'atura, per exemple, per un procés que no li permet, tenim l'opció de forçar l'aturada, però hem de tenir clar que es poden perdre dades (equival a desconnectar l'alimentació d'un ordinador).
 
@@ -232,7 +231,7 @@ Atura i elimina la màquina Vagrant. Això se sol fer periòdicament perquè ja 
 
 ## reload
 
-Sovint modificarem l'arxiu Vagrantfile amb la instància Vagrant executant-se. Si volem aplicar els canvis utilitzarem aquesta comanda, que bàsicament fa un *halt* i un *up* però aplicar els canvis. En fer la recàrrega podem triar aplicar l'aprovisionament o no, això es fa per si no volem tornar a executar un script d'aprovisionament perquè ja s'ha fet anteriorment. 
+Sovint modificarem l'arxiu Vagrantfile amb la instància Vagrant executant-se. Si volem aplicar els canvis utilitzarem aquesta comanda, que bàsicament fa un *halt* i un *up* però aplicar els canvis. En fer la recàrrega podem triar aplicar l'aprovisionament o no, això es fa per si no volem tornar a executar un script d'aprovisionament perquè ja s'ha fet anteriorment.
 
 ```bash
     vagrant reload --provision

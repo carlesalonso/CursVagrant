@@ -47,4 +47,3 @@ Aturar la màquina i comprovar que no deixar aturar la màquina (observar l'erro
 Forçar l'aturada de la màquina:
 
 > vagrant halt -f
-

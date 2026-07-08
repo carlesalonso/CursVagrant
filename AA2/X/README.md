@@ -9,7 +9,7 @@
 3. Crea un projecte anomenat exercici03 usant la inicialització mínima de **generic/ubuntu1804**. Editeu l'arxiu Vagranfile de per tal que tingui les següents configuracions:
 
     * Mapeja a la màquina virtual a la carpeta /home/vagrant una carpeta a *Documentos* que anomenaràs *exercici03*.
-    
+
     * Rediregeix el port 443 de la màquina cap el port 4300 de la màquina física.
 
     * Desactivar l'actualització automàtica del box.

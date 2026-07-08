@@ -38,7 +38,7 @@ Amb la comanda *vagrant plugin help* teniu una llista de les diferents opcions, 
 
 ## Cercant extensions
 
-Ja hem dit que podem instal·larles directament de RubyGems (<https://rubygems.org/)> però també podem trobar extensions a GitHub, Bitbucket,etc. En el cas de GitHub en el repositori oficial de Vagrant es manté una llista d'extensions amb els seus repositoris [link](https://github.com/hashicorp/vagrant/wiki/Available-Vagrant-Plugins).
+Ja hem dit que podem instal·larles directament de RubyGems (<https://rubygems.org/)> però també podem trobar extensions a GitHub, Bitbucket,etc. En el cas de GitHub en el repositori oficial de Vagrant es manté una llista d'extensions amb els seus [repositoris](https://github.com/hashicorp/vagrant/wiki/Available-Vagrant-Plugins).
 
 ## Exemple: Instal·lant una extensió
 
